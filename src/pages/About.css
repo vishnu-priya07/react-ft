@@ -1,0 +1,34 @@
+.about-page {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f4f7f6;
+}
+
+.about-page h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about-page p {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+.about-features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+}

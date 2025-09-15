@@ -1,0 +1,65 @@
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f4f7f6, #e2e8f0);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.cta-btn {
+  background-color: #2d3e50;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.cta-btn:hover {
+  background-color: #1a2733;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+}
+
+.testimonials {
+  margin-top: 40px;
+}
+
+.testimonials h3 {
+  margin-bottom: 20px;
+}
+
+.testimonials blockquote {
+  font-style: italic;
+  background-color: #fff;
+  padding: 15px;
+  margin: 10px auto;
+  max-width: 400px;
+  border-left: 4px solid #2d3e50;
+}
